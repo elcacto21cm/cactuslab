@@ -14,11 +14,11 @@
 <link rel="apple-touch-icon" href="../recursos/icono-180.png">
 <link rel="stylesheet" href="../recursos/estilo.css">
 <style>
-.cielo{background:#f3978f url(img/dia.webp) center 40%/cover;min-height:min(56vw,680px);display:grid;align-items:center;padding:36px max(5vw,18px)}
+.cielo{background:#f3978f url(img/portada.webp) center 35%/cover;min-height:min(56vw,680px);display:grid;align-items:center;padding:36px max(5vw,18px)}
 .cielo>div{max-width:400px;background:#fffaf0;border:3px solid var(--tinta);border-radius:22px;padding:24px 28px}
 .cielo h1{margin:0 0 14px}.cielo p{margin:0;font-weight:700}.cielo .botones{margin-top:18px}.cielo .nota{margin-top:14px;font-size:15px;font-weight:600}
 .mitades{display:grid;grid-template-columns:1fr 1fr}
-.mitades>div{padding:clamp(40px,6vw,84px) max(5vw,18px)}
+.mitades>div{padding:0 0 clamp(32px,5vw,64px)}.mitades img{width:100%;margin-bottom:clamp(24px,4vw,44px)}.mitades h2,.mitades p{margin-inline:max(5vw,18px)}
 .dia{background:var(--sol)}.noche,.bosque{background:var(--noche);color:#fff3dc}
 .guardianes{list-style:none;padding:0;margin:32px auto 0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:32px 14px;text-align:center;font-weight:800}
 .guardianes li{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:10px}
@@ -27,8 +27,9 @@
 .bosque{background:var(--noche) url(img/noche.webp) center 55%/cover;min-height:min(56vw,680px);display:flex;align-items:flex-end}
 .bosque>div{background:linear-gradient(transparent,#201b4af2 45%);width:100%;padding:120px max(5vw,18px) 36px}
 .bosque h2,.bosque p{max-width:1180px;margin-inline:auto}.bosque h2{margin-bottom:.3em}.bosque p{margin-bottom:0}
-.prueba{background:#ffd9c2}
-@media(max-width:760px){.cielo{background-position:60% top;background-size:auto 330px;background-repeat:no-repeat;background-color:#ffd3bd;padding-top:290px}.cielo>div{max-width:none}.mitades{grid-template-columns:1fr}.guardianes{grid-template-columns:repeat(3,1fr);gap:24px 8px;font-size:15px}.guardianes img{height:84px}.bosque{min-height:460px;background-position:55% top}}
+.prueba{background:#ffd9c2}.prueba>div{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:center;justify-content:space-between}.prueba>div>div{flex:1 1 320px}.prueba img{width:clamp(180px,24vw,300px)}
+@media(max-width:1000px){.cielo>div{max-width:300px}}
+@media(max-width:760px){.cielo{background:#fbb089 url(img/portada-movil.webp) center top/100% auto no-repeat;padding-top:78vw}.cielo>div{max-width:none}.mitades{grid-template-columns:1fr}.guardianes{grid-template-columns:repeat(3,1fr);gap:24px 8px;font-size:15px}.guardianes img{height:84px}.bosque{min-height:460px;background-position:55% top}}
 </style>
 </head>
 <body>
@@ -47,10 +48,10 @@
 </section>
 
 <section class="mitades">
-  <div class="dia"><h2>De día, construyes</h2>
+  <div class="dia"><img src="img/construir.webp" width="1200" height="800" alt="Isla de día con molino, pozo, colmena, girasoles y huerto"><h2>De día, construyes</h2>
     <p>Haz crecer la isla cubo por cubo. Planta girasoles y huertos, decora tu jardín y pon a trabajar la colmena, el pozo y el molino.</p>
     <p>Todo da Serenidad, la moneda con la que mejoras tu isla y a tus guardianes.</p></div>
-  <div class="noche"><h2>De noche, resistes</h2>
+  <div class="noche"><img src="img/defender.webp" width="1200" height="800" alt="De noche, la Zorrita, la Tortuga y el Búho atacan a las Inquietudes junto al cristal"><h2>De noche, resistes</h2>
     <p>Las Inquietudes llegan por la luz de tu cristal. Tus guardianes pelean solos y tú decides cuándo usar sus poderes.</p>
     <p>Cada tres noches aparece un jefe. La luna, los eclipses y las tormentas cambian las reglas.</p></div>
 </section>
@@ -76,11 +77,14 @@
   <p>Tu isla se mueve por el cielo, de región en región, hasta llegar al Bosque de Bambú Nocturno.</p></div>
 </section>
 
-<section class="banda prueba">
+<section class="banda prueba"><div>
+<div>
   <h2>Pruébalo ahora</h2>
   <p>La demo es una versión temprana del primer nivel, con tres guardianes. El juego completo tiene más construcciones, mundos y personajes.</p>
   <div class="botones"><a class="boton" href="demo/index.html">Jugar la demo</a><a class="boton claro" href="privacidad/index.html">Política de privacidad</a></div>
-</section>
+</div>
+<img src="../recursos/cactus-feliz.webp" alt="" width="520" height="540" loading="lazy">
+</div></section>
 </main>
 <footer id="contacto"><div>
   <img src="../recursos/logo-completo.webp" alt="Cactus LAB, software y soluciones" width="900" height="285" loading="lazy">
