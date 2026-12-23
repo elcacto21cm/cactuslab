@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CactusLAB</title>
+<meta name="description" content="CactusLAB hace videojuegos que puedes probar gratis en tu navegador. El primero es Ataraxia, una isla flotante que cuidas de día y defiendes de noche.">
+<meta name="theme-color" content="#ffcd50">
+<meta property="og:title" content="CactusLAB">
+<meta property="og:description" content="CactusLAB hace videojuegos que puedes probar gratis en tu navegador. El primero es Ataraxia, una isla flotante que cuidas de día y defiendes de noche.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://elcacto21cm.github.io/cactuslab/recursos/compartir.jpg">
+<link rel="icon" href="recursos/icono-64.png">
+<link rel="apple-touch-icon" href="recursos/icono-180.png">
+<link rel="stylesheet" href="recursos/estilo.css">
+<style>
+.portada{background:linear-gradient(var(--sol) 0 76%,var(--arena) 76%);padding:0 max(5vw,18px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;overflow:hidden}
+.dicho{padding:40px 0 clamp(90px,12vw,150px);max-width:520px;justify-self:end;width:100%}
+.dicho p{font-size:20px}
+.escena{position:relative;height:clamp(420px,46vw,620px)}
+.escena img{position:absolute;width:auto}
+.cactus{height:88%;bottom:5%;left:20%}
+.zorra{height:32%;bottom:3%;left:63%}
+.s1{height:16%;top:12%;left:78%;transform:scaleX(-1)}.s2{height:11%;top:34%;left:88%;transform:scaleX(-1)}
+@media(prefers-reduced-motion:no-preference){.s1{animation:f 4s ease-in-out infinite}.s2{animation:f 5s ease-in-out -2s infinite}}
+@keyframes f{50%{translate:0 14px}}
+.juego{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#ffd9c2;border:3px solid var(--tinta);border-radius:22px;overflow:hidden}
+.juego>div{padding:clamp(22px,3vw,40px);align-self:center}
+.juego h3{font-size:34px}
+.foto img{width:100%;height:100%;object-fit:cover}
+.taller{margin-top:28px}
+@media(max-width:760px){.portada{grid-template-columns:minmax(0,1fr);background:linear-gradient(var(--sol) 0 86%,var(--arena) 86%)}.dicho{padding:20px 0 0;justify-self:start}.escena{height:340px}.cactus{left:8%}.zorra{left:58%}.s1{left:72%}.s2{left:84%}.juego{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="barra"><div>
+  <a class="marca" href="index.html"><img src="recursos/cactus.webp" alt="" width="524" height="690">CactusLAB</a>
+  <nav aria-label="Principal"><a href="index.html#juegos">Juegos</a><a href="index.html#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="portada">
+  <div class="dicho">
+    <h1>CactusLAB</h1>
+    <p>Hacemos videojuegos y los dejamos probar aquí mismo, en tu navegador. Sin instalar nada y sin crear una cuenta.</p>
+    <div class="botones"><a class="boton" href="ataraxia/demo/index.html">Jugar la demo de Ataraxia</a></div>
+  </div>
+  <div class="escena" aria-hidden="true">
+    <img class="s1" src="recursos/inquietud.webp" alt=""><img class="s2" src="recursos/inquietud.webp" alt="">
+    <img class="cactus" src="recursos/cactus.webp" alt="" width="524" height="690">
+    <img class="zorra" src="ataraxia/img/zorrita.webp" alt="">
+  </div>
+</section>
+
+<section class="banda" id="juegos">
+  <h2>Juegos</h2>
+  <!-- JUEGO: copia este <article> completo para agregar otro -->
+  <article class="juego">
+    <a class="foto" href="ataraxia/index.html"><img src="ataraxia/img/dia.webp" width="1200" height="675" alt="La Zorrita saluda junto al cristal de luz en una isla flotante al atardecer"></a>
+    <div>
+      <h3>Ataraxia</h3>
+      <p>Construye una isla que flota entre las nubes. De día la haces crecer; de noche, tus guardianes la defienden de las Inquietudes, unas sombras que quieren la luz de tu cristal.</p>
+      <p><strong>En desarrollo para Android y PC.</strong> Demo disponible.</p>
+      <div class="botones"><a class="boton" href="ataraxia/demo/index.html">Jugar la demo</a><a class="boton claro" href="ataraxia/index.html">Conocer el juego</a></div>
+    </div>
+  </article>
+  <!-- FIN DE JUEGO -->
+  <p class="taller">Aquí irán llegando los demás juegos, cada uno con su propia demo.</p>
+</section>
+</main>
+<footer id="contacto"><div>
+  <p><strong>CactusLAB</strong><br>Contacto: <a class="correo" href="https://github.com/elcacto21cm/cactuslab/issues">escríbenos en GitHub</a></p>
+  <p><a href="ataraxia/privacidad/index.html">Política de privacidad de Ataraxia</a></p>
+</div></footer>
+</body>
+</html>
