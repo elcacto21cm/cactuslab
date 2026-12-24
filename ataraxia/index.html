@@ -20,22 +20,27 @@
 .mitades{display:grid;grid-template-columns:1fr 1fr}
 .mitades>div{padding:0 0 clamp(32px,5vw,64px)}.mitades img{width:100%;margin-bottom:clamp(24px,4vw,44px)}.mitades h2,.mitades p{margin-inline:max(5vw,18px)}
 .dia{background:var(--sol)}.noche,.bosque{background:var(--noche);color:#fff3dc}
-.guardianes{list-style:none;padding:0;margin:32px auto 0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:32px 14px;text-align:center;font-weight:800}
+.guardianes{list-style:none;padding:0;margin:32px auto 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 14px;text-align:center;font-weight:800}
 .guardianes li{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:10px}
 .guardianes img{height:110px;width:auto;object-fit:contain}
-@media(max-width:1100px){.guardianes{grid-template-columns:repeat(3,1fr)}.guardianes img{height:130px}}
+.mundos{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px;margin-top:32px}
+figure{margin:0}figure img{width:100%;border:3px solid var(--tinta);border-radius:18px}
+figcaption{margin-top:12px}figcaption h3{margin-bottom:.2em}figcaption p{margin:0}
+.cuaderno{background:#8f4f3f;color:#fff6e6}.cuaderno>div{display:grid;grid-template-columns:1fr 1.25fr;gap:32px 56px;align-items:center}
+.cuaderno blockquote{margin:24px 0 0;font-size:21px;font-weight:700;line-height:1.45}
+.pantallas{background:var(--sol)}
 .bosque{background:var(--noche) url(img/noche.webp) center 55%/cover;min-height:min(56vw,680px);display:flex;align-items:flex-end}
 .bosque>div{background:linear-gradient(transparent,#201b4af2 45%);width:100%;padding:120px max(5vw,18px) 36px}
 .bosque h2,.bosque p{max-width:1180px;margin-inline:auto}.bosque h2{margin-bottom:.3em}.bosque p{margin-bottom:0}
 .prueba{background:#ffd9c2}.prueba>div{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:center;justify-content:space-between}.prueba>div>div{flex:1 1 320px}.prueba img{width:clamp(180px,24vw,300px)}
 @media(max-width:1000px){.cielo>div{max-width:300px}}
-@media(max-width:760px){.cielo{background:#fbb089 url(img/portada-movil.webp) center top/100% auto no-repeat;padding-top:78vw}.cielo>div{max-width:none}.mitades{grid-template-columns:1fr}.guardianes{grid-template-columns:repeat(3,1fr);gap:24px 8px;font-size:15px}.guardianes img{height:84px}.bosque{min-height:460px;background-position:55% top}}
+@media(max-width:760px){.cielo{background:#fbb089 url(img/portada-movil.webp) center top/100% auto no-repeat;padding-top:78vw}.cielo>div{max-width:none}.mitades{grid-template-columns:1fr}.guardianes{grid-template-columns:repeat(3,1fr);gap:24px 8px;font-size:15px}.mundos,.cuaderno>div{grid-template-columns:1fr}.guardianes img{height:84px}.bosque{min-height:460px;background-position:55% top}}
 </style>
 </head>
 <body>
 <header class="barra"><div>
   <a class="marca" href="../index.html"><img src="../recursos/logo.webp" alt="Cactus LAB, inicio" width="720" height="228"></a>
-  <nav aria-label="Principal"><a href="../index.html#juegos">Juegos</a><a href="../index.html#contacto">Contacto</a></nav>
+  <nav aria-label="Principal"><a href="../index.html#juegos">Juegos</a><a href="avances/index.html">Avances</a><a href="../index.html#contacto">Contacto</a></nav>
 </div></header>
 <main>
 <section class="cielo">
@@ -57,7 +62,7 @@
 </section>
 
 <section class="banda">
-  <h2>Nueve guardianes por conocer</h2>
+  <h2>Once guardianes por conocer</h2>
   <p>Empiezas con la Zorrita y vas desbloqueando a los demás. Suben de nivel, evolucionan y cambian de cara cuando cae la noche.</p>
   <ul class="guardianes">
     <li><img src="img/zorrita.webp" alt="" loading="lazy">Zorrita</li>
@@ -69,12 +74,47 @@
     <li><img src="img/medusa.webp" alt="" loading="lazy">Medusa celeste</li>
     <li><img src="img/tanuki.webp" alt="" loading="lazy">Tanuki de hojas</li>
     <li><img src="img/dragon.webp" alt="" loading="lazy">Dragoncito de nube</li>
+    <li><img src="img/caballito.webp" alt="" loading="lazy">Caballito de mar</li>
+    <li><img src="img/panda.webp" alt="" loading="lazy">Panda rojo</li>
   </ul>
 </section>
 
 <section class="bosque">
   <div><h2>Vence a los jefes y viaja más lejos</h2>
-  <p>Tu isla se mueve por el cielo, de región en región, hasta llegar al Bosque de Bambú Nocturno.</p></div>
+  <p>Tu isla se mueve por el cielo, de región en región, y cada jefe que calmas te acerca a un mundo nuevo.</p></div>
+</section>
+
+<section class="banda" id="mundos">
+  <h2>Cuatro mundos, una sola isla</h2>
+  <p>Tu isla viaja contigo. Cada mundo cambia el cielo, los enemigos y el monumento que se levanta detrás.</p>
+  <div class="mundos">
+    <figure><a href="img/galeria/cielo.webp"><img src="img/galeria/cielo.webp" width="1440" height="809" alt="Isla de día con torre blanca, cerezo gigante, pagoda y cascadas" loading="lazy"></a><figcaption><h3>Cielo del Atardecer</h3><p>Aquí empieza todo. La torre guarda el lugar de una campana muy importante.</p></figcaption></figure>
+    <figure><a href="img/galeria/bosque.webp"><img src="img/galeria/bosque.webp" width="1440" height="809" alt="La misma isla entre bambúes, con el Tanuki y el Dragoncito de nube" loading="lazy"></a><figcaption><h3>Bosque de Bambú Nocturno</h3><p>Se fue flotando justo a la hora de dormir. Las luciérnagas siguen despiertas por si alguien se pierde.</p></figcaption></figure>
+    <figure><a href="img/galeria/templo.webp"><img src="img/galeria/templo.webp" width="1440" height="809" alt="La isla bajo el mar, con burbujas, algas, la Medusa y el Ajolote" loading="lazy"></a><figcaption><h3>Templo Submarino</h3><p>Se hundió con las luces prendidas. En su estante se guardan cartas que llegaron en botellas.</p></figcaption></figure>
+    <figure><a href="img/galeria/volcan.webp"><img src="img/galeria/volcan.webp" width="1440" height="809" alt="La isla frente a dos volcanes y hojas de arce, con el Fénix y el Qilin" loading="lazy"></a><figcaption><h3>Volcán de los Arces</h3><p>El corazón que calentaba el jardín entero. Su faro sigue encendido por si alguien anda perdido.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="banda cuaderno" id="historia"><div>
+  <div>
+    <h2>Lo que cuenta la Zorrita</h2>
+    <p>Hace mucho no había islas, sino un solo jardín con un gran Cristal en el centro. Cada tarde sonaba una campana y todos se contaban lo que les preocupaba. Un día la campana no sonó.</p>
+    <p>La Zorrita guarda lo demás en su Cuaderno. Cada guardián, cada planta y cada piedra de la isla tiene su propia página, y se abren mientras juegas.</p>
+    <blockquote>«Una preocupación escuchada se hace chiquita, bosteza y se duerme.»</blockquote>
+  </div>
+  <figure><a href="img/galeria/cuaderno.webp"><img src="img/galeria/cuaderno.webp" width="1440" height="809" alt="Cuaderno de la Zorrita abierto en el capítulo Una isla que flota" loading="lazy"></a><figcaption>El Cuaderno, dentro del juego.</figcaption></figure>
+</div></section>
+
+<section class="banda pantallas" id="capturas">
+  <h2>Así se ve hoy</h2>
+  <p>Son capturas del juego en desarrollo, así que todavía puede cambiar. Toca una para verla en grande.</p>
+  <div class="mundos">
+    <figure><a href="img/galeria/juego.webp"><img src="img/galeria/juego.webp" width="1440" height="809" alt="Pantalla de juego con la barra de recursos y el panel para construir" loading="lazy"></a><figcaption>Construye con lo que da tu isla.</figcaption></figure>
+    <figure><a href="img/galeria/noche.webp"><img src="img/galeria/noche.webp" width="1440" height="809" alt="La isla de noche, con los guardianes en su forma oscura y sombras alrededor" loading="lazy"></a><figcaption>De noche, los guardianes sacan su otra cara.</figcaption></figure>
+    <figure><a href="img/galeria/guardianes.webp"><img src="img/galeria/guardianes.webp" width="1440" height="809" alt="Ventana de guardianes con la Zorrita, la Tortuga, el Búho y otros tres" loading="lazy"></a><figcaption>Elige quién cuida la isla.</figcaption></figure>
+    <figure><a href="img/galeria/guia.webp"><img src="img/galeria/guia.webp" width="1440" height="809" alt="Guía de objetos con las estructuras grandes y lo que hace cada una" loading="lazy"></a><figcaption>La Guía te dice para qué sirve cada cosa.</figcaption></figure>
+  </div>
+  <div class="botones"><a class="boton" href="avances/index.html">Ver el diario de avances</a></div>
 </section>
 
 <section class="banda prueba"><div>
