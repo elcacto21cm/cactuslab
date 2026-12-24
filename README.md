@@ -9,7 +9,7 @@ Es HTML y CSS sin herramientas de compilación. Lo que llega a `main` se publica
 | `index.html` | Inicio, con la lista de juegos |
 | `recursos/` | Estilo, tipografía Nunito (licencia OFL), logo oficial y mascota |
 | `ataraxia/` | Página del juego |
-| `ataraxia/demo/` | Demo jugable en el navegador |
+| `ataraxia/demo/` | Demo jugable en el navegador. Se genera sola a partir del juego; no se edita a mano |
 | `ataraxia/privacidad/` | Política de privacidad (enlace para Google Play) |
 
 ## Agregar otro juego
